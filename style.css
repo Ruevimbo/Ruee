@@ -1,0 +1,269 @@
+/* ==============================
+   SWEET MANNA BAKERY STYLESHEET
+   ============================== */
+
+/* Fonts - girly & elegant */
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Nunito:wght@300;400;600&display=swap');
+
+:root {
+  --lavender: #d473d4;
+  --golden: #ffd54f;
+  --soft-pink: #fff0f6;
+  --white: #ffffff;
+  --dark: #4a2c2a;
+}
+
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: linear-gradient(to bottom, #fffafc, #fff5f9);
+  color: var(--dark);
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  text-align: center;
+  background: var(--soft-pink);
+  border-bottom: 4px solid var(--golden);
+  padding: 20px;
+}
+
+header h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3rem;
+  color: var(--lavender);
+  margin-bottom: 10px;
+}
+
+header img {
+  max-width: 180px;
+  border-radius: 50%;
+  border: 3px solid var(--golden);
+  margin: 10px 0;
+}
+
+header p {
+  font-style: italic;
+  font-size: 1.1rem;
+  color: var(--dark);
+  margin-bottom: 15px;
+}
+
+/* Navigation */
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  font-weight: 600;
+  color: var(--lavender);
+  padding: 8px 14px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  background-color: var(--white);
+  border: 2px solid var(--golden);
+}
+
+nav a:hover {
+  background: var(--lavender);
+  color: var(--white);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Section Styling */
+section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+section h2 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.5rem;
+  color: var(--lavender);
+  margin-bottom: 15px;
+}
+
+article {
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 700px;
+  background: var(--white);
+  border: 2px solid var(--golden);
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+article h3 {
+  font-size: 1.5rem;
+  color: var(--lavender);
+}
+
+article img {
+  max-width: 100%;
+  border-radius: 15px;
+  margin: 15px 0;
+  border: 3px solid var(--golden);
+}
+
+article:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+/* Daily Verse Rotator */
+.daily-verse {
+  position: relative;
+  height: 2em;
+  overflow: hidden;
+  text-align: center;
+  font-size: 1.2rem;
+  line-height: 2em;
+  margin-top: 20px;
+}
+
+.daily-verse span {
+  position: absolute;
+  width: 100%;
+  left: 0;
+  top: 0;
+  opacity: 0;
+  animation: rotateVerse 25s linear infinite;
+}
+
+.daily-verse span:nth-child(1) { animation-delay: 0s; }
+.daily-verse span:nth-child(2) { animation-delay: 5s; }
+.daily-verse span:nth-child(3) { animation-delay: 10s; }
+.daily-verse span:nth-child(4) { animation-delay: 15s; }
+.daily-verse span:nth-child(5) { animation-delay: 20s; }
+
+@keyframes rotateVerse {
+  0%, 20% { opacity: 1; }
+  25%, 100% { opacity: 0; }
+}
+
+/* Forms */
+form {
+  background: var(--soft-pink);
+  padding: 20px;
+  border-radius: 15px;
+  border: 2px solid var(--golden);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+form label {
+  font-weight: bold;
+  color: var(--dark);
+}
+
+form input, form textarea, form select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 15px;
+  border: 2px solid var(--lavender);
+  border-radius: 10px;
+  outline: none;
+}
+
+form button {
+  background: var(--lavender);
+  color: var(--white);
+  padding: 12px 20px;
+  border: none;
+  border-radius: 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: var(--golden);
+  color: var(--dark);
+}
+
+/* Footer */
+footer {
+  background: var(--lavender);
+  color: var(--white);
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+footer p {
+  margin: 10px 0;
+}
+
+footer img {
+  max-width: 100%;
+  border-top: 3px solid var(--golden);
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+   ============================== */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2.2rem;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  section {
+    padding: 20px;
+  }
+
+  article {
+    padding: 15px;
+  }
+
+  section h2 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  nav a {
+    padding: 6px 10px;
+    font-size: 0.9rem;
+  }
+
+  .daily-verse {
+    font-size: 1rem;
+  }
+
+  form {
+    padding: 15px;
+  }
+
+  form button {
+    width: 100%;
+  }
+}
+
